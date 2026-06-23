@@ -3,12 +3,13 @@
   "idf.espIdfPath": "/home/arvito/esp/esp-idf",
   "idf.pythonInstallPath": "/usr/bin/python3",
   "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
+    "board/esp32c3-builtin.cfg"
   ],
   "idf.toolsPath": "/home/arvito/.espressif",
   "idf.customExtraVars": {
-    "IDF_TARGET": "esp32"
+    "IDF_TARGET": "esp32c3"
   },
-  "idf.port": "/dev/ttyUSB0",
-  "idf.flashType": "UART"
+  "idf.port": "/dev/ttyACM0",
+  "idf.flashType": "UART",
+  "idf.currentSetup": "/home/arvito/esp/esp-idf"
 }
